@@ -1,0 +1,38 @@
+[
+  {
+    "oid": "OID-100001",
+    "orderId": "ORD-100001",
+    "customerId": "CUS-1001",
+    "orderStatus": "COMPLETED",
+    "createdAt": "2026-08-01T09:15:21",
+    "vendor": "Cisco",
+    "serviceType": "Broadband"
+  },
+  {
+    "oid": "OID-100002",
+    "orderId": "ORD-100002",
+    "customerId": "CUS-1002",
+    "orderStatus": "IN_PROGRESS",
+    "createdAt": "2026-08-01T10:42:50",
+    "vendor": "Huawei",
+    "serviceType": "Fiber"
+  },
+  {
+    "oid": "OID-100003",
+    "orderId": "ORD-100003",
+    "customerId": "CUS-1003",
+    "orderStatus": "STUCK",
+    "createdAt": "2026-08-01T11:18:00",
+    "vendor": "Nokia",
+    "serviceType": "Broadband"
+  },
+  {
+    "oid": "OID-100004",
+    "orderId": "ORD-100004",
+    "customerId": "CUS-1004",
+    "orderStatus": "ERRORED",
+    "createdAt": "2026-08-01T12:20:30",
+    "vendor": "Cisco",
+    "serviceType": "TV"
+  }
+]
